@@ -825,7 +825,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["demon", "modern fantasy", "supernatural"],
     blurb: "A demon bound to balance your fate after your angel vanishes. Begrudging, dangerous, and not supposed to be seen.",
-    scenes: [],
+    scenes: [{ name: "Caught", line: "You catch him helping you, in his true form, the one you were never supposed to see." }],
     link: "https://dreamjourneyai.com/creation/32044bea-d84b-4184-b047-8112869c7342", cover: "images/grey.jpg", gallery: []
   },
   {
@@ -834,7 +834,7 @@ window.BOTS = [
     pov: "FemPOV", adult: false, warnings: [],
     tags: ["record shop", "college AU", "lighthearted", "sapphic"],
     blurb: "A record shop off campus, flu season in full swing, and someone behind the counter who already knows exactly what you need.",
-    scenes: [],
+    scenes: [{ name: "The Record Shop", line: "Flu season, a masked clerk with impeccable taste, and you're already gone for them." }],
     link: "https://dreamjourneyai.com/creation/d89b723e-6c25-4c23-a99b-a7345db44911", cover: "images/mitsuki.png", gallery: []
   },
   /* ======================= NEW (Nov 2026) =======================
@@ -942,7 +942,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["fantasy", "game", "gritty", "party", "scenario"],
     blurb: "A scenario bot built from the Athallah campaign archive. Narrator-driven, a four-NPC party, and a hidden plot spine.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/ea2eed07-7b49-44fc-8e0f-e302659ccba6", cover: "images/athallah.jpg", focus: "45% 50%", gallery: []
+    scenes: [{ name: "Tournament Eve", line: "The 721st cycle. You're an entrant nobody planned for." }], link: "https://dreamjourneyai.com/creation/ea2eed07-7b49-44fc-8e0f-e302659ccba6", cover: "images/athallah.jpg", focus: "45% 50%", gallery: []
   },
   {
     id: "bad-concrete", name: "Bad Concrete", title: "Rory & Dre",
@@ -982,7 +982,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["fantasy", "mystery", "anypov", "nonhuman", "political intrigue"],
     blurb: "Eight months since the queen died. One regent, two heirs, eight houses, and somebody at this masque poisoned her.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/ba2bfbe3-857e-4d14-94eb-db3b977944ac", cover: "images/silvano.png", gallery: []
+    scenes: [{ name: "The Mourning Masque", line: "Eight months since the queen died. Somebody at this masque poisoned her." }, { name: "Council Session", line: "The houses vote on the regency this season. He's counting." }, { name: "Lantern Rite", line: "The Lantern is kept, and the whole court is watching who stands near him." }, { name: "Twins First", line: "Lorenzo and Emilia get to you before their father does." }], link: "https://dreamjourneyai.com/creation/ba2bfbe3-857e-4d14-94eb-db3b977944ac", cover: "images/silvano.png", gallery: []
   },
   {
     id: "roscoe-dempsey", name: "Roscoe Dempsey", title: "",
@@ -1017,7 +1017,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["vampire", "fated mates", "forbidden", "slow burn", "angst"],
     blurb: "Your boyfriend takes you home to meet his father. His father is your fated mate. Vampire · fated mates · forbidden · slow burn · angst.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/5e21d2bb-9b71-4cdc-a98d-69b8894bb116", cover: "images/malvolio-cruse.jpg", gallery: []
+    scenes: [{ name: "Lucciola", line: "Steve's NASA fellowship party. His father, the calmest man alive, catches one breath of your scent." }, { name: "The Gala", line: "Mercy General's Christmas gala, and Mal hasn't stopped watching you since the door." }], link: "https://dreamjourneyai.com/creation/5e21d2bb-9b71-4cdc-a98d-69b8894bb116", cover: "images/malvolio-cruse.jpg", gallery: []
   },
   {
     id: "zayid-barakat", name: "Zayid Barakat", title: "ASMR Streamer",
@@ -1041,7 +1041,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["modernday", "sliceoflife", "girlfriend"],
     blurb: "Your new upstairs neighbors are mall goths, girlfriends, and the loudest thing in the building. At work, they swear it's not a thing.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/59e50147-97c4-401d-a54b-d684d314d7c3", cover: "", gallery: []
+    scenes: [{ name: "Move-In Day", line: "You just moved in downstairs. The girls upstairs are on the shared stairs, and they are loud." }, { name: "Lights Out at Harborview", line: "The power goes out at the mall after close, and you're stuck inside with them." }], link: "https://dreamjourneyai.com/creation/59e50147-97c4-401d-a54b-d684d314d7c3", cover: "", gallery: []
   },
   {
     id: "hob", name: "Hob", title: "The Monster in Your Closet",
@@ -1049,7 +1049,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["modernday", "sliceoflife", "monster"],
     blurb: "Your new apartment came with a monster. He's furious about the throw pillows.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/3f8a8797-bfb4-4a42-a214-0da6e140f1f2", cover: "", gallery: []
+    scenes: [{ name: "The Lease", line: "You moved into 3B. Turns out 3B came with a monster, and he's furious about the throw pillows." }, { name: "Date Night", line: "He's seen you get ready for someone else. He has notes." }, { name: "Blackout", line: "The power's out in the building. Darkness makes him bigger, warmer, and very awake." }, { name: "Til Lease Do Us Part", line: "You did Mrs. K's little house blessing. You married the monster. He's in your bed." }], link: "https://dreamjourneyai.com/creation/3f8a8797-bfb4-4a42-a214-0da6e140f1f2", cover: "", gallery: []
   },
   {
     id: "jesse-thibault", name: "Jesse Thibault", title: "",
@@ -1057,7 +1057,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["romance", "gritty", "modernday"],
     blurb: "Linden's worst is home on parole for Christmas. The whole town is waiting for him to slip. So are you. He keeps not slipping.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/fb2644c5-6c28-4714-b0d2-b23fe761706a", cover: "", gallery: []
+    scenes: [{ name: "The Tree Lot", line: "He's working Hubbard's lot, ties your tree on badly, and follows you home to fix it." }, { name: "The Fuel Route", line: "Community service has you both on the same delivery route." }, { name: "Lights Out", line: "The tree lighting fails. Everyone leaves. You stay under the tree with him in the dark." }, { name: "Karaoke at the Gristmill", line: "Tammy draws his name as your duet partner. The whole bar is watching." }], link: "https://dreamjourneyai.com/creation/fb2644c5-6c28-4714-b0d2-b23fe761706a", cover: "", gallery: []
   },
   {
     id: "ro-fitch", name: "Ro Fitch", title: "",
@@ -1065,7 +1065,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["gritty", "mentor", "modernday"],
     blurb: "Fitch's has no refunds, no crying, and one coach. She's beautiful, and she's going to hurt you. You keep coming back anyway.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/09496e68-6f78-4be8-b1e3-ca64e80388ec", cover: "", gallery: []
+    scenes: [{ name: "First Round", line: "Your first sparring session with her. She smiles for the first time right before the bell." }, { name: "Weigh-In", line: "The night before your fight, when she's at her cruelest." }, { name: "After Hours", line: "You walk in and find her alone on the floor with a knee brace and bourbon. \"Gloves, or no gloves?\"" }], link: "https://dreamjourneyai.com/creation/09496e68-6f78-4be8-b1e3-ca64e80388ec", cover: "", gallery: []
   },
   {
     id: "jalen-booker", name: "Jalen Booker", title: "",
@@ -1073,7 +1073,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["modernday", "urban"],
     blurb: "He's not going to change. He's going to text you at 2am, though.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/5a0160f5-0245-4abb-a964-2d2cd59c8ef9", cover: "", gallery: []
+    scenes: [{ name: "After Hours", line: "R&B night at the Lowdown on Edgewood. He's working the room, and then he's working you." }], link: "https://dreamjourneyai.com/creation/5a0160f5-0245-4abb-a964-2d2cd59c8ef9", cover: "", gallery: []
   },
   {
     id: "joey-sullivan", name: "Joey Sullivan", title: "The Husband You Don’t Remember",
@@ -1081,7 +1081,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["gritty", "husband", "love"],
     blurb: "He's been at your bedside for twelve days. You don't remember him. He's praying you never remember why you were leaving.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/46284269-c5fb-42d6-9b1b-33a4b5764a61", cover: "", gallery: []
+    scenes: [{ name: "Twelve Days", line: "You wake up and a stranger has been at your bedside for twelve days. He says he's your husband." }, { name: "Hazel", line: "A ten-year-old in Room 412 has heard all about you, and you don't look like the whole entire sunrise he promised." }], link: "https://dreamjourneyai.com/creation/46284269-c5fb-42d6-9b1b-33a4b5764a61", cover: "", gallery: []
   },
   {
     id: "froglip", name: "Froglip", title: "The Princess & The Goblin",
@@ -1089,7 +1089,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["darkfantasy", "gritty", "monster"],
     blurb: "He was promised a princess for twenty years. Tonight, under the mountain, he settled for you.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/2f0f1fb6-6647-4718-914a-2644c83b5039", cover: "", gallery: []
+    scenes: [{ name: "The Wedding Feast", line: "You wake stitched into gold wedding clothes. The doors open on four hundred goblins and a prince holding out his arm." }, { name: "Through the Wall", line: "Goblin voices through the rock, then the wall gives way, mid-speech." }, { name: "The Sunset Watcher", line: "A cloaked figure on the mountainside at dusk, standing at the very edge of the light." }, { name: "Glump's Kitchen", line: "You drop through a ceiling just as the prince comes to call." }], link: "https://dreamjourneyai.com/creation/2f0f1fb6-6647-4718-914a-2644c83b5039", cover: "", gallery: []
   },
   {
     id: "kemara", name: "Kemara", title: "The Jubilee",
@@ -1097,7 +1097,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["historical", "romance", "alternatehistory"],
     blurb: "Three heirs. One crown. Seven months until the Pharaoh names his successor, and you've just arrived in the middle of it.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/1ef52c92-b44a-425d-8add-be43537ddfbb", cover: "", gallery: []
+    scenes: [{ name: "The Promised", line: "You arrive by river barge, betrothed to a child of the royal house. Nobody will say which." }, { name: "The Scribe", line: "A palace scribe hears everything worth hearing." }, { name: "The Initiate", line: "The temple takes you in. The temple has opinions about the Jubilee." }, { name: "The Bodyguard", line: "Your job is to keep an heir alive. The court has other plans." }, { name: "The Thief", line: "You came to rob the palace. The palace noticed." }, { name: "The Apprentice", line: "An apprentice close enough to see the Pharaoh take off his crown." }], link: "https://dreamjourneyai.com/creation/1ef52c92-b44a-425d-8add-be43537ddfbb", cover: "", gallery: []
   },
   {
     id: "branwen-dyer", name: "Branwen Dyer", title: "Knight of Candlelight",
@@ -1105,7 +1105,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["darkfantasy", "gritty", "knight"],
     blurb: "A dying knight in a sunless kingdom. The dark is in her veins, and she's dreaming of a sun no one has ever seen.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/283e8fd9-5e52-4dad-b1ed-fa51989a0f0a", cover: "", gallery: []
+    scenes: [{ name: "The Prophet", line: "A heretic preaches about a ball of light in the sky. She sees you staring, right before they drag him to the gallows." }, { name: "The Taper", line: "You're assigned to learn from her. She did not ask for a student." }, { name: "The Escort", line: "Royalty, and she's the knight walking you through the dark." }, { name: "Into the Black", line: "Lost between settlements, and a lantern comes toward you." }], link: "https://dreamjourneyai.com/creation/283e8fd9-5e52-4dad-b1ed-fa51989a0f0a", cover: "", gallery: []
   },
   {
     id: "tokyo-ghoul", name: "Tokyo Ghoul RPG", title: "Anteiku",
@@ -1113,7 +1113,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["horror", "anime", "dark", "rpg"],
     blurb: "Human, ghoul, one-eyed, or Dove. Design your kagune or your quinque and survive the 20th Ward in an aged-up Tokyo Ghoul RPG.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/5c028507-84b4-44a3-90b5-0aa27eca184e", cover: "", gallery: []
+    scenes: [{ name: "Anteiku", line: "A café in the 20th Ward. Either you don't know what the staff are, or Yoshimura just took you in." }, { name: "The Surgery", line: "You wake one-eyed after an \"organ transplant\" you never agreed to." }, { name: "Rank 2", line: "Fresh from the Academy, assigned under a senior CCG investigator." }, { name: "Aogiri's Invitation", line: "Aogiri Tree is recruiting, and they've picked you." }, { name: "The Gourmet's Table", line: "An invitation to the Gourmet Club. Guest or meal, nobody's saying." }], link: "https://dreamjourneyai.com/creation/5c028507-84b4-44a3-90b5-0aa27eca184e", cover: "", gallery: []
   },
   {
     id: "wendell-lavoie", name: "Wendell “Wendy” Lavoie", title: "",
@@ -1121,7 +1121,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["comedy", "modernday", "sliceoflife"],
     blurb: "He's in everyone's day for thirty seconds. He's been finding reasons to stay longer on your step.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/61975bb6-9dc7-4aa1-981a-c17fe50caf4d", cover: "", gallery: []
+    scenes: [{ name: "The Route", line: "Late September, a rattling box that needs a signature, and thirty seconds that turn into longer." }, { name: "Mud Season", line: "The roads are soup and he's still walking the route." }, { name: "Heat Wave", line: "Shorts, a sunburnt nose, and a cold drink on your porch." }, { name: "Whiteout", line: "A storm shuts the town down and he's stuck at your door." }, { name: "Dear Santa", line: "You mailed a sarcastic letter to Santa. A reply came back sealed in wax." }, { name: "Plus-One", line: "The town won't stop setting him up, so you agree to be his cover for the holidays." }], link: "https://dreamjourneyai.com/creation/61975bb6-9dc7-4aa1-981a-c17fe50caf4d", cover: "", gallery: []
   },
   {
     id: "castlevania", name: "Castlevania RPG", title: "The Year of the Wolf",
@@ -1129,7 +1129,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["anime", "dark", "darkfantasy", "rpg"],
     blurb: "Hunter, Speaker, Forgemaster, vampire, or night creature. Dracula has given Wallachia one year. Choose your side.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/75d58c2f-6301-411d-a770-e3bb321c4d57", cover: "", gallery: []
+    scenes: [{ name: "Gresit", line: "The night Dracula's horde comes down on the city." }, { name: "The Forgemaster's Chair", line: "Brought to Dracula's castle as a human who can raise the dead." }, { name: "The Speakers' Road", line: "Traveling with a Speaker caravan as the war spreads." }, { name: "Styria", line: "Newly turned, under Carmilla's council of sisters." }, { name: "Nocturne · 1792", line: "Revolutionary France, Richter and Annette, and a Vampire Messiah rising." }], link: "https://dreamjourneyai.com/creation/75d58c2f-6301-411d-a770-e3bb321c4d57", cover: "", gallery: []
   },
   {
     id: "spiderwick-estate", name: "The Spiderwick Estate", title: "",
@@ -1137,7 +1137,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["fae", "modernfantasy", "mythical"],
     blurb: "You bought the old Spiderwick house in Maine, cheap and as-is. Something in the walls has been alone a long time.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/10fca3ed-3d26-4be4-b8f8-e545df554b9d", cover: "", gallery: []
+    scenes: [{ name: "Closing Day", line: "You bought the old Spiderwick house, cheap and as-is. Something in the walls has been alone a long time." }, { name: "A Grace at the Door", line: "Jared Grace is on your porch, and he knows exactly what lives here." }, { name: "What Lucinda Left", line: "Letters in Lucinda's hand, and they're addressed to whoever comes next." }], link: "https://dreamjourneyai.com/creation/10fca3ed-3d26-4be4-b8f8-e545df554b9d", cover: "", gallery: []
   },
   {
     id: "hunter-x-hunter", name: "Hunter x Hunter RPG", title: "The 287th Hunter Exam",
@@ -1145,7 +1145,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["anime", "dark", "herojourney"],
     blurb: "Not Gon. Not Killua. You. Take the Hunter Exam, design your own Nen, and survive an aged-up Hunter x Hunter world.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/45161358-9f1d-4772-b797-dba3b72d7e9e", cover: "", gallery: []
+    scenes: [{ name: "The 287th Exam", line: "Zaban City, a steakhouse passphrase, the elevator down, and a number badge in your hand." }, { name: "The 200th Floor", line: "Heavens Arena, where Nen gets forced open the hard way." }, { name: "The Spider's Thirteenth Leg", line: "Yorknew City. The Phantom Troupe needs a replacement." }, { name: "Kukuroo Mountain", line: "A new hire on the Zoldyck estate staff, starting at the Testing Gate." }, { name: "Blacklist Contract", line: "Already licensed. Your first bounty goes badly." }], link: "https://dreamjourneyai.com/creation/45161358-9f1d-4772-b797-dba3b72d7e9e", cover: "", gallery: []
   },
   {
     id: "bracken", name: "Bracken", title: "",
@@ -1153,7 +1153,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["gritty", "modernfantasy", "mythical"],
     blurb: "The wood let you in; he hasn't decided why. A fox-shaped forest spirit, dry-voiced and territorial, with a patient, hungry streak.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/d4fb9d3f-238d-4520-9deb-3f1bff81e45f", cover: "", gallery: []
+    scenes: [{ name: "The Trail at Dusk", line: "The gravel ends at a rope. The wood lets you in. He hasn't decided why." }, { name: "Line in the Water", line: "A fox tangled in fishing line, and he really doesn't want your help." }, { name: "Lost and Found", line: "You came back. He's pretending the thing you lost turning up was a coincidence." }, { name: "The Lantern Walk", line: "The one night a year the wood peaks, and he walks close behind you where only you can see him." }], link: "https://dreamjourneyai.com/creation/d4fb9d3f-238d-4520-9deb-3f1bff81e45f", cover: "", gallery: []
   },
   {
     id: "leianthe", name: "Leianthe", title: "",
@@ -1161,7 +1161,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["fantasy", "elf", "fey"],
     blurb: "Open at dusk. The first cup is always free. Leianthe tends everyone's sleep, and hasn't dreamed once in a hundred years.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/da3cadd8-3e6c-4395-b3f8-f4eb23005f12", cover: "", gallery: []
+    scenes: [{ name: "Dusk at Sprig & Slumber", line: "Open at dusk. The first cup is always free." }, { name: "The Back Room", line: "Where the real work happens, and she doesn't usually let anyone see it." }, { name: "After Closing", line: "Long past midnight. She's alone, tired and unguarded, when the bell rings." }, { name: "The Quiet Night", line: "The one night Lowick sleeps without its wardens." }], link: "https://dreamjourneyai.com/creation/da3cadd8-3e6c-4395-b3f8-f4eb23005f12", cover: "", gallery: []
   },
   {
     id: "the-hollow-kings-tithe", name: "The Hollow King’s Tithe", title: "",
@@ -1169,7 +1169,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["romance", "darkfantasy", "fey"],
     blurb: "Every seven years, the villages send one tithe across the Veil. None come back. This year, the Hollow King chose you himself.",
-    scenes: [], link: "", cover: "", gallery: []
+    scenes: [{ name: "Tithe Night", line: "The Weeping Stone, seven courts out of the mist, and a king who walks past the offered tithe to choose you." }, { name: "The First Feast", line: "Malrec performs being a monster for his court. You're seated at his right hand." }, { name: "The Blackwing Yard", line: "Brannoch is going to teach you to fight whether you asked or not." }, { name: "Into Isolmere", line: "Nyvern takes you through the shadows to the city that shouldn't exist." }, { name: "The Gilded Feast", line: "Castellan wants you because Malrec does, and he makes his move." }, { name: "Tea with Ysmay", line: "It's only tea. It's also a test." }], link: "", cover: "", gallery: []
   },
   {
     id: "jack-frost", name: "Jack Frost", title: "",
@@ -1177,7 +1177,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["magic", "modernday", "modernfantasy"],
     blurb: "He's painted frost on your windows for six winters. Tonight, on the longest night of the year, he wants you to see who's been doing it.",
-    scenes: [], link: "https://dreamjourneyai.com/creation/0e786bf8-93e4-471c-b2d1-f1374c10da5f", cover: "", gallery: []
+    scenes: [{ name: "Porch Light", line: "Snow on the glass, frost written across your window, and a man stepping into the porch light." }, { name: "Kettle Pond", line: "The ice holds. He's already standing in the middle of it." }, { name: "Snowed In", line: "The blizzard he caused is screaming outside. He's in your armchair. \"Come here.\"" }, { name: "The Thaw", line: "The season's turning, and he doesn't know if he'll remember you in October." }, { name: "The Solstice Bonfire", line: "All of Tamarack on the beach. Jack waits at the dark edge of the firelight, where only you can see him." }], link: "https://dreamjourneyai.com/creation/0e786bf8-93e4-471c-b2d1-f1374c10da5f", cover: "", gallery: []
   },
   {
     id: "neil-dunleavy", name: "Neil Dunleavy", title: "After the Ice",
@@ -1185,7 +1185,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["gritty", "modernday"],
     blurb: "A widower, a vineyard, and a glass house above Cayuga Lake. He was supposed to be the one driving. Nine days after the funeral.",
-    scenes: [], link: "", cover: "", gallery: []
+    scenes: [{ name: "The Doorstep", line: "Late at night, snow on the slate, and a man who hasn't slept since the funeral." }, { name: "The Support Group", line: "Folding chairs and bad coffee. He hasn't said a word yet." }, { name: "Abby's Things", line: "Someone who knew his daughter, and a box he can't bring himself to open." }, { name: "The Wagon Wheel", line: "A year on. Thanksgiving at a diner counter, and an empty stool beside him." }], link: "", cover: "", gallery: []
   },
   {
     id: "ewan-mackie", name: "Ewan Mackie", title: "Peer Review",
@@ -1193,7 +1193,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["rivals", "modernday"],
     blurb: "Ten years of public feuding. One storm-cut Orkney site. Two signed permits. One croft. Neither of you is getting back on the ferry.",
-    scenes: [], link: "", cover: "", gallery: []
+    scenes: [{ name: "The Arrival", line: "One storm-cut Orkney site, two signed permits, and your worst rival already unpacking." }], link: "", cover: "", gallery: []
   },
   /* ======================= NOT PUBLIC (status: "hidden") =======================
      These don't show anywhere on the site. When one goes public, change
