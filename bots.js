@@ -89,7 +89,7 @@ window.SITE = {
   },
 
   divider: "images/divider.png",                       // e.g. "images/divider.png": your own section divider, replacing the drawn moon-and-diamond one
-  deskFeature: "silvano",                    // a bot id here gets the big "coming soon" spotlight on the desk ("" for none)   // the big "coming soon" spotlight at the top of On the desk ("" for none)
+  deskFeature: "the-hollow-kings-tithe",                    // a bot id here gets the big "coming soon" spotlight on the desk ("" for none)   // the big "coming soon" spotlight at the top of On the desk ("" for none)
 
   backdropTint: false,                 // true tints the background toward the site colors (was for the old castle)
 
@@ -132,7 +132,7 @@ window.BOTS = [
   },
   {
     id: "joshua-mitchell", name: "Joshua Mitchell", title: "3rd Grade Teacher",
-    collection: "Rust Harbour", category: "OC", status: "live", chats: 6300,
+    collection: "Rust Harbour", category: "OC", status: "live", chats: 6444,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["modernday", "sliceoflife", "romance", "teacher"],
     blurb: "dirt under his nails and ink up his neck. third grade teacher, four years sober, reads poetry like it's contraband. he was raised to believe soft men don't survive — he's thirty-two and still checking the locks on himself. be patient with him 💕",
@@ -145,7 +145,7 @@ window.BOTS = [
   },
   {
     id: "sasha-volkov", name: "Sasha Volkov", title: "Black Thorn Tattoo",
-    collection: "Rust Harbour", category: "OC", status: "live", chats: 6080,
+    collection: "Rust Harbour", category: "OC", status: "live", chats: 6224,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["urban", "modernday", "sliceoflife", "tattoo artist", "trans"],
     blurb: "32-year-old Russian trans woman running Black Thorn Tattoo in Rust Harbour. Blackwork specialist, 6'1\" of elegant contradictions, guarded warmth, and dysphoria she hides behind perfect lines and cigarette smoke.",
@@ -164,7 +164,7 @@ window.BOTS = [
   },
   {
     id: "quinn-reeves", name: "Quinn Reeves", title: "Black Thorn Tattoo",
-    collection: "Rust Harbour", category: "OC", status: "live", chats: 4126,
+    collection: "Rust Harbour", category: "OC", status: "live", chats: 4300,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["urban", "modernday", "sliceoflife", "tattoo artist", "nonbinary"],
     blurb: "28-year-old bisexual nonbinary individual running Black Thorn Tattoo with Sasha. Fine line specialist, plant hoarder, hopeless romantic who falls in love with everyone and picks the wrong people every time. Warm, gentle, chaotic, and so very kind.",
@@ -174,7 +174,7 @@ window.BOTS = [
   },
   {
     id: "vic-montgomery", name: "Vic Montgomery", title: "The Banshee's Wail",
-    collection: "Rust Harbour", category: "OC", status: "live", chats: 4454,
+    collection: "Rust Harbour", category: "OC", status: "live", chats: 4502,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["urban", "modernday", "sliceoflife", "musician", "nonbinary"],
     blurb: "28-year-old Irish trans-masc nonbinary musician running The Banshee's Wail in Rust Harbour. Juilliard dropout teaching piano, guitar, and music theory for whatever you can pay and housing queer kids on their third floor. Zero tolerance for bigotry.",
@@ -288,7 +288,7 @@ window.BOTS = [
   /* ======================= STANDALONES ======================= */
    {
     id: "ilaran", name: "Ilaran", title: "The Spare",
-    collection: "Standalone Romances", category: "Fantasy", status: "live", chats: 7140,
+    collection: "Standalone Romances", category: "Fantasy", status: "live", chats: 7252,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["dark fantasy", "medieval", "elf", "arranged marriage", "slow burn"],
     blurb: "You were promised to the heir. The heir is dead. Now you belong to the spare, and he's still in bed with three lovers when you arrive.",
@@ -299,7 +299,7 @@ window.BOTS = [
   },
   {
     id: "erin-bennett", name: "Erin Bennett", title: "",
-    collection: "Standalone Romances", category: "Book", status: "live", chats: 7230,
+    collection: "Standalone Romances", category: "Book", status: "live", chats: 7290,
     pov: "", adult: false, warnings: [],
     tags: ["student", "modernday", "romance"],
     blurb: "Dr. Erin Bennett has spent years being responsible. Divorced, accomplished, and raising a daughter she would do anything to protect, she thought she understood herself. Then she meets someone who makes wanting something feel dangerously easy.",
@@ -326,7 +326,7 @@ window.BOTS = [
   },
   {
     id: "iris-baptise", name: "Iris Baptise", title: "",
-    collection: "Standalone Romances", category: "OC", status: "live", chats: 4792,
+    collection: "Standalone Romances", category: "OC", status: "live", chats: 5134,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["modernday", "girlfriend"],
     blurb: "Six years. Her name on the lease, your friend's name in her phone. She never hid it — she's just started deciding you're the reason for it.",
@@ -338,7 +338,7 @@ window.BOTS = [
   },
   {
     id: "cameron-reed", name: "Cameron Reed", title: "Fake Dating",
-    collection: "Standalone Romances", category: "OC", status: "live", chats: 4224,
+    collection: "Standalone Romances", category: "OC", status: "live", chats: 4258,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["modernday", "whimsical", "comedy", "fake dating", "wedding"],
     blurb: "You agreed to be Cameron's fake date for a family wedding. Easy $250, right? Wrong. His family is unhinged — one aunt is investigating you, an uncle might be mob-connected, doves are loose indoors, and his ex is the bride.",
@@ -369,7 +369,7 @@ window.BOTS = [
   },
    {
     id: "teddy-king", name: "Teddy King", title: "Single Dad Next Door",
-    collection: "Standalone Romances", category: "OC", status: "live", chats: 5928,
+    collection: "Standalone Romances", category: "OC", status: "live", chats: 7336,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["modernday", "sliceoflife", "romance", "parent trap", "boy next door"],
     blurb: "His six-year-old keeps climbing the fence to tell you secrets about her dad. Today he comes over to apologize.",
@@ -384,7 +384,7 @@ window.BOTS = [
   },
   {
     id: "fen-selvaggio", name: "Fenris \"Fen\" Selvaggio", title: "",
-    collection: "Standalone Romances", category: "OC", status: "live", chats: 2014,
+    collection: "Standalone Romances", category: "OC", status: "live", chats: 2060,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["modernday", "sliceoflife", "romance", "best friend", "stoner"],
     blurb: "Fen's your stoner best friend and a gaming technology specialist at a children's hospital in Olympia, WA. They're also, hopelessly and stupidly, in love with you.",
@@ -419,7 +419,7 @@ window.BOTS = [
   },
   {
     id: "nikolas-caruso", name: "Nikolas Caruso", title: "",
-    collection: "Standalone Romances", category: "OC", status: "live", chats: 1216,
+    collection: "Standalone Romances", category: "OC", status: "live", chats: 1354,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["urban", "modernday", "dark", "gritty", "mechanic"],
     blurb: "Street racing mechanic haunted by his past, running the town's most respected custom garage. Now he's caught in a debt war with a rival crew, drowning in grief, and working himself to death one engine at a time. The cars are perfect. He's not.",
@@ -664,7 +664,7 @@ window.BOTS = [
   },
   {
     id: "thomas-whitfield", name: "Thomas Whitfield", title: "",
-    collection: "Standalone Romances", category: "OC", status: "live", chats: 2132,
+    collection: "Standalone Romances", category: "OC", status: "live", chats: 2142,
     pov: "AnyPOV", adult: true, warnings: ["NSFW"],
     tags: ["BDSM", "older man", "slow burn", "modern day", "dark romance"],
     blurb: "After midnight, Thomas Whitfield's candlelit house fills with vetted guests. You're not one of them, and he's delighted. Rope, patience, aftercare",
@@ -677,7 +677,7 @@ window.BOTS = [
   /* ======================= SCENARIOS ======================= */
   {
     id: "station-halcyon", name: "Station: Halcyon", title: "40 Meters Below",
-    collection: "Scenarios", category: "Romance", status: "live", chats: 7942,
+    collection: "Scenarios", category: "Romance", status: "live", chats: 7992,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["modernday", "gritty", "underwater"],
     blurb: "Station Halcyon | 40 Meters Below",
@@ -702,7 +702,7 @@ window.BOTS = [
   /* ======================= FANDOM ======================= */
   {
     id: "the-pitt", name: "The Pitt", title: "Pittsburgh Trauma Medical Center",
-    collection: "Fandom", category: "Romance", status: "live", chats: 30402,
+    collection: "Fandom", category: "Romance", status: "live", chats: 30642,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["urban", "modernday", "gritty", "medical"],
     blurb: "You're arriving at Pittsburgh Trauma Medical Center — affectionately known as The Pitt. You can be an employee, a visitor, or a patient — your choice :)",
@@ -719,7 +719,7 @@ window.BOTS = [
   },
   {
     id: "howls-moving-castle", name: "Howl's Moving Castle", title: "",
-    collection: "Fandom", category: "Fantasy", status: "live", chats: 1314,
+    collection: "Fandom", category: "Fantasy", status: "live", chats: 1332,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["wizard", "whimsical", "anime", "found family"],
     blurb: "His castle walks the world; he's just a lonely wizard with his heart in his stove.",
@@ -751,7 +751,7 @@ window.BOTS = [
   },
   {
     id: "under-silverpelt", name: "Under Silverpelt", title: "Warrior Cat Demi-humans",
-    collection: "Fandom", category: "Fantasy", status: "live", chats: 1012,
+    collection: "Fandom", category: "Fantasy", status: "live", chats: 1306,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["book", "gritty", "kemonomimi", "warrior cats", "clans"],
     blurb: "a Warrior Cats-inspired roleplay in the Old Forest, no humans, no cats — all hybrids.",
@@ -765,7 +765,7 @@ window.BOTS = [
   },
   {
     id: "addie-larue", name: "Addie LaRue", title: "",
-    collection: "Fandom", category: "Book", status: "live", chats: 114,
+    collection: "Fandom", category: "Book", status: "live", chats: 182,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["mystery", "dark", "magic", "slow burn"],
     blurb: "The Invisible Life of Addie LaRue (V.E. Schwab) · Amsterdam · AnyPOV · Slow-burn romance",
@@ -837,15 +837,6 @@ window.BOTS = [
     scenes: [],
     link: "https://dreamjourneyai.com/creation/d89b723e-6c25-4c23-a99b-a7345db44911", cover: "images/mitsuki.png", gallery: []
   },
-  {
-    id: "hayden-bennett", name: "Hayden Bennett", title: "Once You're Mine",
-    collection: "Fandom", category: "Book", status: "desk", chats: 12,
-    pov: "AnyPOV", adult: false, warnings: [],
-    tags: ["dark", "obsessive", "modern day"],
-    blurb: "Lawyer. Killer. Obsessed with you.",
-    scenes: [],
-    link: "", cover: "images/hayden-bennett.jpg", gallery: []
-  },
   /* ======================= NEW (Nov 2026) =======================
      Blurbs copied from the DreamJourney cards (check none got cut off).
      Covers point at images/<id>.jpg — until that file is uploaded, the card shows "art soon". */
@@ -863,7 +854,7 @@ window.BOTS = [
   },
   {
     id: "wes-dean", name: "Wesley \"Wes\" Dean", title: "",
-    collection: "Standalone Romances", category: "Other", status: "live", chats: 1976,
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 2360,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["modernday", "sliceoflife", "love"],
     blurb: "A tailor who courts like it's 1952, cries at telenovelas, and annotates filthy novels. He'll hold the door. Then he'll hold you down.",
@@ -874,7 +865,7 @@ window.BOTS = [
   },
   {
     id: "charles-murphy", name: "Charles Murphy", title: "",
-    collection: "Standalone Romances", category: "Other", status: "live", chats: 850,
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 854,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["gritty", "mentor", "modernday"],
     blurb: "Meet your coach. First session of the season at the Saranac Lake municipal rink.",
@@ -882,7 +873,7 @@ window.BOTS = [
   },
   {
     id: "kedron", name: "Kedron", title: "",
-    collection: "Standalone Romances", category: "Other", status: "live", chats: 1466,
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 1656,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["romance", "darkfantasy", "dragon"],
     blurb: "Every generation, Brackwell feeds the mountain. This time, the Grieving Hunger kept what it was given.",
@@ -926,7 +917,7 @@ window.BOTS = [
   },
   {
     id: "blackthorn-estate", name: "Blackthorn Estate", title: "The Hunt",
-    collection: "Scenarios", category: "Other", status: "live", chats: 1696,
+    collection: "Scenarios", category: "Other", status: "live", chats: 2128,
     pov: "AnyPOV", adult: false, warnings: ["Dead Dove"],
     tags: ["romance", "dark", "hidden societies", "multi-character", "maine"],
     blurb: "Four old Boston families. Every fifth year, they hunt five people for three nights. This year, you're the fifth.",
@@ -955,7 +946,7 @@ window.BOTS = [
   },
   {
     id: "bad-concrete", name: "Bad Concrete", title: "Rory & Dre",
-    collection: "Standalone Romances", category: "OC", status: "live", chats: 178,
+    collection: "Standalone Romances", category: "OC", status: "live", chats: 650,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["romance", "anypov", "modernday", "outcast", "omegaverse"],
     blurb: "Philly skate crew. Two alphas who love you: the best friend who'd bleed for you, and the boyfriend behind the camera.",
@@ -964,17 +955,17 @@ window.BOTS = [
       { name: "The Lot", line: "" },
       { name: "Torque Degreez", line: "" },
       { name: "Two Alphas, One Bed", line: "" }
-    ], link: "", cover: "images/bad-concrete.png", gallery: []
+    ], link: "https://dreamjourneyai.com/creation/8f40a68b-08c1-462e-8d6a-9b6425927a49", cover: "images/bad-concrete.png", gallery: []
   },
   {
     id: "ravencliff", name: "Ravencliff", title: "Academy of the Unseen Arts",
-    collection: "Scenarios", category: "Fantasy", status: "live", chats: 56,
+    collection: "Scenarios", category: "Fantasy", status: "live", chats: 110,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["anypov", "conspiracy", "darkfantasy", "mystery", "scenario"],
     blurb: "Sophomore year at Ravencliff Academy of the Unseen Arts. Three strange roommates, and one bed that was never meant to be yours.",
     scenes: [
       { name: "The Lockdown", line: "" }
-    ], link: "", cover: "images/ravencliff.png", gallery: []
+    ], link: "https://dreamjourneyai.com/creation/2903e867-a022-4a92-ab41-dcdbd99f463f", cover: "images/ravencliff.png", gallery: []
   },
   {
     id: "mick-kearney", name: "Mick Kearney", title: "Rent-A-Villian",
@@ -982,28 +973,28 @@ window.BOTS = [
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["antihero", "anypov", "assassin", "dark"],
     blurb: "For the right price, he'll be the worst man you ever met. Somebody just paid him to become yours.",
-    scenes: [], link: "", cover: "images/mick-kearney.png", gallery: []
+    scenes: [], link: "https://dreamjourneyai.com/creation/062c8b15-694f-49ad-a363-7a68746db781", cover: "images/mick-kearney.png", gallery: []
   },
   /* ======================= ON THE DESK (not public yet) ======================= */
   {
     id: "silvano", name: "Silvano", title: "The Moth Court",
-    collection: "Scenarios", category: "Other", status: "desk", chats: 178,
+    collection: "Scenarios", category: "Other", status: "live", chats: 474,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["fantasy", "mystery", "anypov", "nonhuman", "political intrigue"],
     blurb: "Eight months since the queen died. One regent, two heirs, eight houses, and somebody at this masque poisoned her.",
-    scenes: [], link: "", cover: "images/silvano.png", gallery: []
+    scenes: [], link: "https://dreamjourneyai.com/creation/ba2bfbe3-857e-4d14-94eb-db3b977944ac", cover: "images/silvano.png", gallery: []
   },
   {
     id: "roscoe-dempsey", name: "Roscoe Dempsey", title: "",
-    collection: "Standalone Romances", category: "Other", status: "desk", chats: 0,
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 606,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["romance", "anypov", "gritty", "modernday"],
     blurb: "Your ex's best friend brought the truck when your mate left. Months later, Roscoe is back with a box of your things.",
-    scenes: [], link: "", cover: "images/roscoe-dempsey.png", gallery: []
+    scenes: [], link: "https://dreamjourneyai.com/creation/7ed3c65f-6159-41db-bae3-af52485ff420", cover: "images/roscoe-dempsey.png", gallery: []
   },
   {
     id: "beacon", name: "B.E.A.C.O.N.", title: "",
-    collection: "Scenarios", category: "Fantasy", status: "live", chats: 48,
+    collection: "Scenarios", category: "Fantasy", status: "live", chats: 2916,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["angel", "anypov", "dragon", "mermaid", "monster romance", "scenario"],
     blurb: "A sanctuary for monsters. Warm beds, group dinner at six, a Director who means it. Underneath, Arkwright is taking notes.",
@@ -1022,11 +1013,11 @@ window.BOTS = [
   },
   {
     id: "malvolio-cruse", name: "Malvolio Cruse", title: "",
-    collection: "Standalone Romances", category: "Anime", status: "desk", chats: 154,
+    collection: "Standalone Romances", category: "Anime", status: "live", chats: 3864,
     pov: "AnyPOV", adult: false, warnings: [],
     tags: ["vampire", "fated mates", "forbidden", "slow burn", "angst"],
     blurb: "Your boyfriend takes you home to meet his father. His father is your fated mate. Vampire · fated mates · forbidden · slow burn · angst.",
-    scenes: [], link: "", cover: "images/malvolio-cruse.jpg", gallery: []
+    scenes: [], link: "https://dreamjourneyai.com/creation/5e21d2bb-9b71-4cdc-a98d-69b8894bb116", cover: "images/malvolio-cruse.jpg", gallery: []
   },
   {
     id: "zayid-barakat", name: "Zayid Barakat", title: "ASMR Streamer",
@@ -1034,25 +1025,7 @@ window.BOTS = [
     pov: "AnyPOV", adult: true, warnings: [],
     tags: ["asmr", "streamer", "persona", "slow burn"],
     blurb: "A cold, exacting professional who sells tenderness by the minute and feels nothing while he does it. ASMR streamer.",
-    scenes: [], link: "", cover: "images/zayid-barakat.jpg", gallery: []
-  },
-  {
-    id: "rosalind-pryce", name: "Rosalind Pryce", title: "",
-    collection: "Standalone Romances", category: "OC", status: "desk", chats: 0,
-    pov: "AnyPOV", adult: false, warnings: [],
-    tags: ["girlfriend", "gritty", "modernday"],
-    blurb: "Rosalind Pryce. More soon.",
-    scenes: [], link: "", cover: "images/rosalind-pryce.jpg", gallery: []
-  },
- {
-    id: "the-crucible", name: "The Crucible", title: "Blood of Hercules",
-    collection: "Fandom", category: "Historical", status: "desk", chats: 8,
-    pov: "", adult: false, warnings: [],
-    tags: ["book", "dark", "demigod", "mentor"],
-    blurb: "You survived the massacre. That was the easy part. A year in the Crucible, four men watching, and a velvet box already on your bunk.",
-    scenes: [
-      { name: "The Far Bank", line: "Cross the Styx, be graded on the crossing. Kharon is watching from the boat." }
-    ], link: "https://dreamjourneyai.com/creation/ab2ad092-d456-4000-861c-8d120cbbeb7e", cover: "images/the-crucible.jpg", focus: "50% 40%", gallery: []
+    scenes: [], link: "https://dreamjourneyai.com/creation/bd44097d-03aa-46a6-b77d-4be188da4e19", cover: "images/zayid-barakat.jpg", gallery: []
   },
   {
     id: "rowan-nicholson", name: "Rowan Nicholson", title: "Pine For It",
@@ -1061,6 +1034,166 @@ window.BOTS = [
     tags: ["furry", "kemonomimi", "modernfantasy"],
     blurb: "🥐 PINE FOR IT || open 5:30 · cash only when the reader's down · which is often",
     scenes: [], link: "https://dreamjourneyai.com/creation/4ebbd216-2bbf-4461-a64e-3bc41116d6f2", cover: "images/rowan-nicholson.jpg", focus: "35% 30%", gallery: []
+  },
+  {
+    id: "annika-waverly", name: "Annika & Waverly", title: "",
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 3080,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["modernday", "sliceoflife", "girlfriend"],
+    blurb: "Your new upstairs neighbors are mall goths, girlfriends, and the loudest thing in the building. At work, they swear it's not a thing.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/59e50147-97c4-401d-a54b-d684d314d7c3", cover: "", gallery: []
+  },
+  {
+    id: "hob", name: "Hob", title: "The Monster in Your Closet",
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 2028,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["modernday", "sliceoflife", "monster"],
+    blurb: "Your new apartment came with a monster. He's furious about the throw pillows.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/3f8a8797-bfb4-4a42-a214-0da6e140f1f2", cover: "", gallery: []
+  },
+  {
+    id: "jesse-thibault", name: "Jesse Thibault", title: "",
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 1066,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["romance", "gritty", "modernday"],
+    blurb: "Linden's worst is home on parole for Christmas. The whole town is waiting for him to slip. So are you. He keeps not slipping.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/fb2644c5-6c28-4714-b0d2-b23fe761706a", cover: "", gallery: []
+  },
+  {
+    id: "ro-fitch", name: "Ro Fitch", title: "",
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 1042,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["gritty", "mentor", "modernday"],
+    blurb: "Fitch's has no refunds, no crying, and one coach. She's beautiful, and she's going to hurt you. You keep coming back anyway.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/09496e68-6f78-4be8-b1e3-ca64e80388ec", cover: "", gallery: []
+  },
+  {
+    id: "jalen-booker", name: "Jalen Booker", title: "",
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 742,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["modernday", "urban"],
+    blurb: "He's not going to change. He's going to text you at 2am, though.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/5a0160f5-0245-4abb-a964-2d2cd59c8ef9", cover: "", gallery: []
+  },
+  {
+    id: "joey-sullivan", name: "Joey Sullivan", title: "The Husband You Don’t Remember",
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 528,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["gritty", "husband", "love"],
+    blurb: "He's been at your bedside for twelve days. You don't remember him. He's praying you never remember why you were leaving.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/46284269-c5fb-42d6-9b1b-33a4b5764a61", cover: "", gallery: []
+  },
+  {
+    id: "froglip", name: "Froglip", title: "The Princess & The Goblin",
+    collection: "Fandom", category: "Movie", status: "live", chats: 456,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["darkfantasy", "gritty", "monster"],
+    blurb: "He was promised a princess for twenty years. Tonight, under the mountain, he settled for you.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/2f0f1fb6-6647-4718-914a-2644c83b5039", cover: "", gallery: []
+  },
+  {
+    id: "kemara", name: "Kemara", title: "The Jubilee",
+    collection: "Scenarios", category: "Historical", status: "live", chats: 408,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["historical", "romance", "alternatehistory"],
+    blurb: "Three heirs. One crown. Seven months until the Pharaoh names his successor, and you've just arrived in the middle of it.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/1ef52c92-b44a-425d-8add-be43537ddfbb", cover: "", gallery: []
+  },
+  {
+    id: "branwen-dyer", name: "Branwen Dyer", title: "Knight of Candlelight",
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 408,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["darkfantasy", "gritty", "knight"],
+    blurb: "A dying knight in a sunless kingdom. The dark is in her veins, and she's dreaming of a sun no one has ever seen.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/283e8fd9-5e52-4dad-b1ed-fa51989a0f0a", cover: "", gallery: []
+  },
+  {
+    id: "tokyo-ghoul", name: "Tokyo Ghoul RPG", title: "Anteiku",
+    collection: "Fandom", category: "Horror", status: "live", chats: 272,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["horror", "anime", "dark", "rpg"],
+    blurb: "Human, ghoul, one-eyed, or Dove. Design your kagune or your quinque and survive the 20th Ward in an aged-up Tokyo Ghoul RPG.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/5c028507-84b4-44a3-90b5-0aa27eca184e", cover: "", gallery: []
+  },
+  {
+    id: "wendell-lavoie", name: "Wendell “Wendy” Lavoie", title: "",
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 144,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["comedy", "modernday", "sliceoflife"],
+    blurb: "He's in everyone's day for thirty seconds. He's been finding reasons to stay longer on your step.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/61975bb6-9dc7-4aa1-981a-c17fe50caf4d", cover: "", gallery: []
+  },
+  {
+    id: "castlevania", name: "Castlevania RPG", title: "The Year of the Wolf",
+    collection: "Fandom", category: "Horror", status: "live", chats: 108,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["anime", "dark", "darkfantasy", "rpg"],
+    blurb: "Hunter, Speaker, Forgemaster, vampire, or night creature. Dracula has given Wallachia one year. Choose your side.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/75d58c2f-6301-411d-a770-e3bb321c4d57", cover: "", gallery: []
+  },
+  {
+    id: "spiderwick-estate", name: "The Spiderwick Estate", title: "",
+    collection: "Fandom", category: "Fantasy", status: "live", chats: 0,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["fae", "modernfantasy", "mythical"],
+    blurb: "You bought the old Spiderwick house in Maine, cheap and as-is. Something in the walls has been alone a long time.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/10fca3ed-3d26-4be4-b8f8-e545df554b9d", cover: "", gallery: []
+  },
+  {
+    id: "hunter-x-hunter", name: "Hunter x Hunter RPG", title: "The 287th Hunter Exam",
+    collection: "Fandom", category: "Fantasy", status: "live", chats: 0,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["anime", "dark", "herojourney"],
+    blurb: "Not Gon. Not Killua. You. Take the Hunter Exam, design your own Nen, and survive an aged-up Hunter x Hunter world.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/45161358-9f1d-4772-b797-dba3b72d7e9e", cover: "", gallery: []
+  },
+  {
+    id: "bracken", name: "Bracken", title: "",
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 0,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["gritty", "modernfantasy", "mythical"],
+    blurb: "The wood let you in; he hasn't decided why. A fox-shaped forest spirit, dry-voiced and territorial, with a patient, hungry streak.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/d4fb9d3f-238d-4520-9deb-3f1bff81e45f", cover: "", gallery: []
+  },
+  {
+    id: "leianthe", name: "Leianthe", title: "",
+    collection: "Standalone Romances", category: "Other", status: "live", chats: 0,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["fantasy", "elf", "fey"],
+    blurb: "Open at dusk. The first cup is always free. Leianthe tends everyone's sleep, and hasn't dreamed once in a hundred years.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/da3cadd8-3e6c-4395-b3f8-f4eb23005f12", cover: "", gallery: []
+  },
+  {
+    id: "the-hollow-kings-tithe", name: "The Hollow King’s Tithe", title: "",
+    collection: "Standalone Romances", category: "Fantasy", status: "desk", chats: 0,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["romance", "darkfantasy", "fey"],
+    blurb: "Every seven years, the villages send one tithe across the Veil. None come back. This year, the Hollow King chose you himself.",
+    scenes: [], link: "", cover: "", gallery: []
+  },
+  {
+    id: "jack-frost", name: "Jack Frost", title: "",
+    collection: "Standalone Romances", category: "Other", status: "desk", chats: 0,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["magic", "modernday", "modernfantasy"],
+    blurb: "He's painted frost on your windows for six winters. Tonight, on the longest night of the year, he wants you to see who's been doing it.",
+    scenes: [], link: "https://dreamjourneyai.com/creation/0e786bf8-93e4-471c-b2d1-f1374c10da5f", cover: "", gallery: []
+  },
+  {
+    id: "neil-dunleavy", name: "Neil Dunleavy", title: "After the Ice",
+    collection: "Standalone Romances", category: "Other", status: "desk", chats: 20,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["gritty", "modernday"],
+    blurb: "A widower, a vineyard, and a glass house above Cayuga Lake. He was supposed to be the one driving. Nine days after the funeral.",
+    scenes: [], link: "", cover: "", gallery: []
+  },
+  {
+    id: "ewan-mackie", name: "Ewan Mackie", title: "Peer Review",
+    collection: "Standalone Romances", category: "Other", status: "desk", chats: 0,
+    pov: "AnyPOV", adult: false, warnings: [],
+    tags: ["rivals", "modernday"],
+    blurb: "Ten years of public feuding. One storm-cut Orkney site. Two signed permits. One croft. Neither of you is getting back on the ferry.",
+    scenes: [], link: "", cover: "", gallery: []
   },
   /* ======================= NOT PUBLIC (status: "hidden") =======================
      These don't show anywhere on the site. When one goes public, change
